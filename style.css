@@ -1,0 +1,42 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #ffffff;
+    direction: rtl;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.welcome {
+    text-align: center;
+    background: #172238;
+    padding: 40px 25px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #263957;
+}
+
+.welcome h1 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
